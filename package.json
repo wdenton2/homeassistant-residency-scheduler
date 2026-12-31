@@ -1,0 +1,12 @@
+{
+  "name": "residency-scheduler",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Month and week shift scheduling with Home Assistant",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node residency_scheduler/bundle.js",
+    "demo": "node tests/demo-runner.js Residency-Scheduler-Demo.html",
+    "test": "node --test tests/scheduler.test.js"
+  }
+}

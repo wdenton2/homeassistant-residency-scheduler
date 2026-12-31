@@ -1,0 +1,4 @@
+*.sqlite*
+web/demo.js
+*.html
+!web/index.html

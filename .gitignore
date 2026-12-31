@@ -1,0 +1,6 @@
+.DS_Store
+*.sqlite*
+node_modules/
+options.json
+Residency-Scheduler-Demo.html
+.env*

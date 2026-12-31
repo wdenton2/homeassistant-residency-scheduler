@@ -1,0 +1,10 @@
+configuration:
+  calendar_entity:
+    name: Google Calendar entity
+    description: Enter the Home Assistant calendar entity ID. Leave empty to plan without publishing.
+  time_zone:
+    name: Schedule time zone
+    description: Use an IANA time zone such as America/New_York. Shift hours follow this zone.
+  publish_enabled:
+    name: Enable calendar changes
+    description: Allow confirmed additions, updates and removals on the configured calendar. Leave off for drafts only.
